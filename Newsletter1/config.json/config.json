@@ -1,0 +1,60 @@
+```json
+{
+  "newsletter": {
+    "name": "The Strategic Review",
+    "language": "English",
+    "reading_time": "60 minutes",
+    "delivery_day": "Sunday",
+    "delivery_time": "08:00",
+    "timezone": "Europe/Madrid"
+  },
+
+  "recipient": {
+    "email": "james.vale60@gmail.com"
+  },
+
+  "regions": [
+    "Mexico",
+    "United States",
+    "Europe",
+    "Asia",
+    "Other strategically relevant countries"
+  ],
+
+  "topics": [
+    "Geopolitics",
+    "Economics",
+    "Diplomacy",
+    "International Security"
+  ],
+
+  "sections": [
+    "Executive Summary",
+    "Regional Developments",
+    "Economics",
+    "Diplomacy Tracker",
+    "Featured Deep Dive",
+    "Charts and Data",
+    "Strategic Outlook",
+    "Things to Watch Next Week",
+    "Calendar",
+    "Recommended Reading"
+  ],
+
+  "models": {
+    "triage": "gpt-5.5-mini",
+    "editor": "gpt-5.5"
+  },
+
+  "collection": {
+    "articles_per_source": 15,
+    "maximum_selected_articles": 40,
+    "minimum_relevance_score": 12
+  },
+
+  "email": {
+    "subject_prefix": "The Strategic Review",
+    "sender_name": "The Strategic Review"
+  }
+}
+```

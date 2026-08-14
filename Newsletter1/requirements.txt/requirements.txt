@@ -1,0 +1,12 @@
+```text
+openai>=1.100.0
+feedparser>=6.0.11
+python-dotenv>=1.0.1
+Jinja2>=3.1.6
+Markdown>=3.8
+matplotlib>=3.10.0
+pandas>=2.2.3
+requests>=2.32.3
+beautifulsoup4>=4.13.4
+python-dateutil>=2.9.0
+```
